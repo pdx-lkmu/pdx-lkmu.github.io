@@ -3,7 +3,7 @@
 # PDX-lkmu - Portland Linux Kernel Meetup
 This is where we post the public web and calendar for the monthly Portland Linux Kernel Meetup.
 
-Each commit to this repo automatically updates the static web site at https://ikluft.github.io/pdx-lkmu/ .
+Each commit to this repo automatically updates the static web site at https://pdx-lkmu.github.io/ .
 
 _Contents_
 
@@ -113,10 +113,10 @@ We don't yet have a system to automatically have the Portland-area Calagator tec
 
 Until then, follow these manual steps:
 
-* Verify the newly-posted event you just made is actually listed in our [iCal RSS feed](https://ikluft.github.io/pdx-lkmu/calendar.ics)
+* Verify the newly-posted event you just made is actually listed in our [iCal RSS feed](https://pdx-lkmu.github.io/calendar.ics)
 * Go to <a href="https://calagator.org/">calagator.org</a>
 * Click "Import events" on Calagator's top menu.
-* Enter the URL of our feed into the box: https://ikluft.github.io/pdx-lkmu/calendar.ics
+* Enter the URL of our feed into the box: https://pdx-lkmu.github.io/calendar.ics
 * That imports our raw event data. But you're not done yet. On the right sidebar, click "edit" because we want to add some metadata.
 * In the "Tags" field enter these comma-delimited tags: PDXLKMU, kernel, linux
 * Solve the Captcha to hint that you're probably not a bot. This will probably take some temporary tweaks to browser anti-tracking defenses to get it to work.

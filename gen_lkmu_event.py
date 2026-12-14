@@ -38,7 +38,7 @@ PDX_LKMU_DEFAULTS = {
     "start_time": "18:00",
     "end_time": "21:00",
     "time_zone": "US/Pacific",
-    "url": "https://ikluft.github.io/pdx-lkmu/",
+    "url": "https://pdx-lkmu.github.io/",
     "location": "0",
 }
 
@@ -78,7 +78,7 @@ All experience levels are welcome. This is a friendly and casual meetup.
 Look for a table with a plush Tux penguin.
 
 To get timely reminders of Portland Linux Kernel Meetups, see
-[https://ikluft.github.io/pdx-lkmu/subscribing-to-pdx-lkmu-events.html](https://ikluft.github.io/pdx-lkmu/subscribing-to-pdx-lkmu-events.html).'''
+[https://pdx-lkmu.github.io/subscribing-to-pdx-lkmu-events.html](https://pdx-lkmu.github.io/subscribing-to-pdx-lkmu-events.html).'''
 
 #
 # exceptions
