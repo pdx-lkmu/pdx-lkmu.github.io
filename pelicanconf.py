@@ -25,14 +25,14 @@ AUTHOR_FEED_RSS = None
 # additional menu items
 # used by Blue Penguin theme
 MENUITEMS = (
-    ('GitHub repo', 'https://github.com/ikluft/pdx-lkmu'),
+    ('GitHub repo', 'https://github.com/pdx-lkmu/pdx-lkmu.github.io'),
     ('Linux Kernel', 'https://www.kernel.org/'),
 )
 
 # Blogroll
 # from original example, appears to be ignored by Blue Penguin theme
 LINKS = (
-    ("🗓️🐧 iCalendar for PDX Linux Kernel Meetup", "https://ikluft.github.io/pdx-lkmu/calendar.ics"),
+    ("🗓️🐧 iCalendar for PDX Linux Kernel Meetup", "https://pdx-lkmu.github.io/calendar.ics"),
     ("🌦️🌛 Downtown Portland weather", "https://forecast.weather.gov/MapClick.php?lon=-122.692&lat=45.534"),
     ("🚈🚏 TriMet trip planner", "https://trimet.org/home/planner/"),
     ("✉️🗳️ Google Groups discussion for PDX Linux Kernel Meetup", "https://groups.google.com/g/pdxkernel"),
