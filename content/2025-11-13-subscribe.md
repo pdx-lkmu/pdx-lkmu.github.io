@@ -7,6 +7,6 @@ Whichever calendaring system you use, you can subscribe to the Portland Linux Ke
 by adding any one of the following URLs as a calendar. You will then automatically get our events in your
 calendar soon after they get posted.
 
-  * [https://ikluft.github.io/pdx-lkmu/calendar.ics](https://ikluft.github.io/pdx-lkmu/calendar.ics) (direct from our site, this gets updated first before importing to Calagator)
+  * [https://pdx-lkmu.github.io/calendar.ics](https://pdx-lkmu.github.io/calendar.ics) (direct from our site, this gets updated first before importing to Calagator)
   * [https://calagator.org/events/search.ics?tag=PDXLKMU](https://calagator.org/events/search.ics?tag=PDXLKMU)
   * [webcal://calagator.org/events/search.ics?tag=PDXLKMU](webcal://calagator.org/events/search.ics?tag=PDXLKM)
